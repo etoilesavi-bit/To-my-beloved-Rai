@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <titl>Tres</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap');
+
+    body {
+      margin: 0;
+      background: linear-gradient(135deg, #fceabb, #f8b500);
+      font-family: 'Poppins', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      min-height: 100vh;
+      color: #3a1a00;
+      overflow-x: hidden;
+      padding: 20px;
+    }
+
+    .container {
+      background: #fff3d6;
+      border-radius: 15px;
+      max-width: 600px;
+      width: 100%;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+      padding: 30px;
+      text-align: center;
+    }
+
+    h1 {
+      font-weight: 700;
+      font-size: 2.5rem;
+      margin-bottom: 15px;
+      color: #c06c00;
+    }
+
+    #reason {
+      font-size: 1.3rem;
+      margin: 40px 0 50px;
+      min-height: 120px;
+      line-height: 1.5;
+    }
+
+    button {
+      background-color: #c06c00;
+      border: none;
+      color: white;
+      padding: 12px 30px;
+      font-size: 1.1rem;
+      border-radius: 30px;
+      cursor: pointer;
+      box-shadow: 0 5px 15px rgba(192, 108, 0, 0.5);
+      transition: background-color 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #a05a00;
+    }
+
+    footer {
+      margin-top: 40px;
+      font-size: 0.9rem;
+      color: #7a4c00;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Happy 3rd Monthsary! ^^</h1>
+    <div id="reason">Loading : p</div>
+    <button id="nextBtn">Keep pushing this button, bebe ko!</button>
+    <footer>Made with love and puyat just for you.
+      Read until you reach the end, I hope you have enough patience for this po hehe
+    </footer>
+  </div>
+
+  <script>
+    const reasons = [
+  "To my beloved, Rai..."
+  "I don't recall anything that had happen after the month of November",
+  "but happy 3rd monthsary, baby!! I only remember that this month started something else",
+  "Something that I really don't expect 'cause you were out of sight na the first week of December.",
+  "But skip to where we're planning for a year end party, I was expecting it will only be us SBG ang mag c-celebrate.",
+  "However, we need more people for us to complete the payment that time, and that's how I felt your presence again—sa gc.",
+  "But me being me, completely ignored but at the same time, taas kilay na naman ang yobmot na ’to.",
+  "At least that time, the hatred wasn't too much na hahahaha. It's just, papansin ka talaga sa gc na yon, ako na tahimik lang ehe.",
+  "We do really love recalling what we have done last year, no? I can't believe I found someone who's also as nostalgic as me, someone who will look back to the good past.",
+  "Even if I don't show it too much, I am also amazed of how we are right now from what we are last year.",
+  "I remember getting quiet right after I saw you walking with Mae and Andrie, the time na nagtatalo pa kung sino magbibitbit ng hawak ni Mae.",
+  "Omg, so pa-pwet kayo pareho. I was annoyed e, like ganiyan pala kayo kay Mae? Tas yung expectations ko was like, how much more kung may partner silang babae?",
+  "But I get your perspective on that, you have an exception when it comes to something like that.",
+  "I really love that about you, feeling even luckiest to have you.",
+  "Although Mae is your bestest friend only, but that doesn't mean you won't help a girl.",
+  "Juicecolored, bading. And then you will hide yourself para lang mag yb, gawain talaga e.",
+  "But that was funny now that I think of it, then your standards about tomboy na naka ios.",
+  "Then nagkatabi sa jeep, now playing Jeepney Love Story. Kidding! Natawa ako nung nagkatinginan tayo e, sinamaan ko ng tingin, ikaw parang confuse na ewan.",
+  "Kasi di ka makakapag smoke, e kaso gusto ko sa dulo, si mae nasa kabilang dulo.",
+  "Ewan, in the moment, deep inside of me—natatawa na ako sa'yo. You were like scared or something. Until we're on our byahe na, kaharap na kita, andaming ganap din e.",
+  "I accidentally dropped the nail polish, and even got it before you even do it.", 
+  "Nye, kahit anong haba at pagiging gentleman mo, hindi ko kinailangan heheheheh.",
+  "I still have the video when you were singing, I got to admit na dun na ako totally natutuwa sa existence mo.",
+  "You're truly a funny guy, and I'm too mababaw kaya tawa lang si bading.",
+  "Then yung time na inaahitan ko ng brow si Andrie, the rest were doing other boys' makeup, sumilip and labas ka kaagad e.",
+  "I guess you were expecting to get involve, no? Trust me, dear, sa sobrang tuwa ko na sa'yo that time and kung napansin agad kita na sumilip? Gagawin kitang real life barbie hehe, loveu!",
+  "Almost time for morning, and everyone is exhausted with their own actions, falling asleep inside. Ako na matibay, hindi tataob kahit lasing. And that's how me and you talked, heart-to-heart.",
+  "In this one, I will try to express whole-heartedly what I felt during the dawn. I don't remember exactly how we ended up talking about what hurted us, but pareho tayong nagbibidahan. To let you know, again and again, ikaw ang pinaka unang nakaaalam ng lahat-lahat ng nangyari sa'kin, for some reason, I felt safe spilling it to you that day. Hindi ko alam bakit hindi ako umiyak, but I really wanted to cry and release it, to show much I've been through those years.",
+  "Dinaan ko sa expression ang pag k-kwento sa'yo, I guess my tears didn't wanna show up pa. Then you shared something din, which I also felt bad sa na-experience mo. Although you shared small lang, and that dawn was all about my past, you're still listening.",
+  "I still couldn't believe na sa'yo ko mai-rreveal yung katangahan ko, for an hour and a half—I felt heard by you.",
+  "Now that I realized it, I was all out ranting. Ngayon, ni-hindi ko ma-express yung gusto kong sabihin and nakakapag bother sa'kin na ginagawa mo. I'm starting to tear up while writing this by the way.",
+  "Tell me po, I'm not a bad girlfriend naman, diba?",
+  "It is valid for me to feel such bad emotions because of my hormones, no? It's just that, I'm still doubting you after what happened.",
+  "You were fully aware naman po, and we already talked about you going out late at night naman din. Why can't it change? : (",
+  "But, I'm also at fault. Sabihin natin na I still don't communicate with you. I still couldn't find the reason why, para pa rin akong natatakot magsabi ng totoong nararamdaman ko.",
+  "At the same time, hindi pa rin ako marunong i-express completely yung sarili ko. You know that.",
+  "Don't worry, if you hated that, I despise myself as much than you po. Plus, I got really triggered when you said, sa'yo ko lang po di naisipang magloko. Ang pangit ng dating, haha.","I'm worrying about you kahit ano pang sabihin mo sa'kin, to the point na nawawala ako sa mood haha, kasi matigas ngani ulo. Kaya these past few days, ang cold ko. Hindi ko alam kung nakikiramdam ka or wtvr, you know what they say naman, your actions are reflections as well to our emotion.",
+ ",Beside that, I appreciate your other efforts. I do really hope you don't change and grow even more. Stop being a manchild cause you're turning 21 na. I hope your frontal lobe will develop soon, para maintindihan mo ako even in my silence.",
+  "I love you thru ups and downs pa rin, happy 3rd monthsary, my asawa!",
+  
+  "Will always be your short-tempered girlfriend, ciao. mwaaa!!"
+        ];
+
+    let currentIndex = 0;
+    const reasonEl = document.getElementById('reason');
+    const btn = document.getElementById('nextBtn');
+
+    function showReason(index) {
+      reasonEl.textContent = reasons[index];
+    }
+
+    btn.addEventListener('click', () => {
+      currentIndex++;
+      if (currentIndex >= reasons.length) {
+        currentIndex = 0;
+      }
+      showReason(currentIndex);
+    });
+
+    // Show the first reason initially
+    showReason(currentIndex);
+  </script>
+</body>
+</html>
